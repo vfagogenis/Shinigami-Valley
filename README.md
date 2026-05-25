@@ -1,15 +1,21 @@
 # Shinigami Valley
-##$${\color{red}Custom Minecraft Server Infrastructure}$$
+```diff
++ Custom Minecraft Server Infrastructure
+```
 
 Shinigami Valley is a custom Minecraft server project built on PaperMC 1.21.x with a focus on modular architecture, backend infrastructure, server security concepts, and long-term ecosystem development.
 
 The goal of the project is to gradually replace public dependencies with internally developed systems while improving software engineering, Java backend development, and anti-cheat research skills.
 
-##$${\color{red}Current Development Focus}$$
+```diff
++ Current Development Focus
+```
 
 The project is currently focused on building the foundational infrastructure required for a scalable custom server environment.
 
-##$${\color{red}Current work includes:}$$
+```diff
++ Current work includes:
+```
 
 Core plugin architecture
 Command framework planning
@@ -31,12 +37,16 @@ Paper API
 Adventure API
 ProtocolLib
 
-##$${\color{red}Author}$$
+```diff
++ Author
+```
 Vasileios Fagogenis
 Cybersecurity (OSCP) & OSINT Researcher
 Java & Python Developer
 Ethical Hacking Enthusiast
 Founder of Yakuza Elite Fight Club
 
-##$${\color{red}Disclaimer}$$
+```diff
++ Disclaimer
+```
 This repository is an active learning and development project focused on software engineering, Minecraft infrastructure systems, and anti-cheat research.
